@@ -11,3 +11,6 @@ wheels/
 .vscode
 model.pth
 loss.pdf
+gpt2
+
+*.zip
